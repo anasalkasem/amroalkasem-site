@@ -68,17 +68,39 @@ html{scroll-behavior:smooth}
 #site-ar,#site-en{background:transparent!important;font-weight:500!important;font-size:18px!important}
 .sh{font-weight:600}
 .bgl{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bgs{position:absolute;display:block;opacity:.45;animation-name:drift,twinkle;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate}
+.bgs{position:absolute;display:block;opacity:.3;animation-name:drift,twinkle;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate}
 .bgs.dm{border:2px solid #D9BC8C;transform:rotate(45deg)}
 .bgs.rg0{border:2px solid #D9BC8C;border-radius:50%}
 .bgs.dt{background:#F6E8C8;border-radius:50%;box-shadow:0 0 10px 2px rgba(217,188,140,.55)}
 .bgs.sp{background:#D9BC8C;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
 @keyframes drift{from{translate:0 0;rotate:0deg}to{translate:40px -70px;rotate:180deg}}
-@keyframes twinkle{from{opacity:.15}to{opacity:.6}}
+@keyframes twinkle{from{opacity:.1}to{opacity:.4}}
+[id]{scroll-margin-top:96px}
+.gal .ph{position:relative;cursor:pointer}.pgal .ph img{cursor:zoom-in}
+.gal .ph::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(10,9,8,.62) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23F6E8C8'/%3E%3C/svg%3E") center/26px no-repeat;border:2px solid #D9BC8C;pointer-events:none;z-index:2}
+.ba{position:relative;width:100%;max-width:460px;aspect-ratio:3/4;overflow:hidden;border:2px solid #D9BC8C;border-radius:18px;background:#1A1611}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .b2{clip-path:inset(0 0 0 var(--p))}
+.ba .bah{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#F6E8C8;box-shadow:0 0 12px rgba(0,0,0,.6)}
+.ba .bah::after{content:"";position:absolute;top:50%;left:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:#D9BC8C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314110C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/22px no-repeat}
+.ba .bal{position:absolute;top:14px;padding:4px 12px;border-radius:999px;background:rgba(10,9,8,.72);color:#F6EFE2;font-size:14px;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.wa{position:fixed;bottom:18px;inset-inline-end:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#D9BC8C;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px -6px rgba(0,0,0,.7);animation:pulse 2.8s ease-out infinite}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,4,3,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
+#lb img{max-width:100%;max-height:calc(100% - 140px);border:2px solid #D9BC8C;border-radius:16px}
+#lb .x{position:absolute;top:14px;inset-inline-end:14px;width:48px;height:48px;border-radius:50%;border:2px solid #D9BC8C;background:transparent;color:#F6EFE2;font-size:26px;line-height:1;cursor:pointer}
+#lb a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#D9BC8C;color:#14110C;font-weight:700;font-family:'Tajawal',system-ui,sans-serif}
+@media (max-width:640px){
+header{padding:10px 16px!important;flex-wrap:nowrap!important}
+header nav{flex-wrap:nowrap!important;gap:8px!important}
+header nav .nv{display:none}
+header nav a[href^="#book"]{padding:8px 16px!important;white-space:nowrap}
+[id]{scroll-margin-top:76px}
+}
 </style>
 </head>
 <body>
-<div class="bgl" aria-hidden="true"><i class="bgs dm" style="left:21%;top:53%;width:12px;height:12px;animation-duration:26s,5s;animation-delay:-2s,-8s"></i><i class="bgs rg0" style="left:48%;top:77%;width:8px;height:8px;animation-duration:16s,9s;animation-delay:-6s,-0s"></i><i class="bgs dt" style="left:57%;top:56%;width:4px;height:4px;animation-duration:17s,6s;animation-delay:-2s,-8s"></i><i class="bgs sp" style="left:9%;top:75%;width:14px;height:14px;animation-duration:17s,6s;animation-delay:-20s,-0s"></i><i class="bgs dm" style="left:76%;top:53%;width:18px;height:18px;animation-duration:16s,6s;animation-delay:-1s,-8s"></i><i class="bgs rg0" style="left:39%;top:56%;width:10px;height:10px;animation-duration:18s,9s;animation-delay:-3s,-4s"></i><i class="bgs dt" style="left:89%;top:26%;width:6px;height:6px;animation-duration:17s,9s;animation-delay:-18s,-3s"></i><i class="bgs sp" style="left:14%;top:73%;width:12px;height:12px;animation-duration:27s,5s;animation-delay:-18s,-0s"></i><i class="bgs dm" style="left:28%;top:66%;width:18px;height:18px;animation-duration:26s,9s;animation-delay:-13s,-5s"></i><i class="bgs rg0" style="left:76%;top:61%;width:14px;height:14px;animation-duration:21s,7s;animation-delay:-7s,-2s"></i><i class="bgs dt" style="left:33%;top:13%;width:6px;height:6px;animation-duration:25s,7s;animation-delay:-16s,-7s"></i><i class="bgs sp" style="left:95%;top:60%;width:12px;height:12px;animation-duration:20s,9s;animation-delay:-2s,-1s"></i><i class="bgs dm" style="left:55%;top:24%;width:18px;height:18px;animation-duration:28s,7s;animation-delay:-4s,-7s"></i><i class="bgs rg0" style="left:7%;top:88%;width:14px;height:14px;animation-duration:17s,9s;animation-delay:-18s,-5s"></i><i class="bgs dt" style="left:90%;top:47%;width:5px;height:5px;animation-duration:25s,8s;animation-delay:-18s,-7s"></i><i class="bgs sp" style="left:13%;top:37%;width:8px;height:8px;animation-duration:23s,5s;animation-delay:-1s,-4s"></i><i class="bgs dm" style="left:89%;top:60%;width:18px;height:18px;animation-duration:20s,8s;animation-delay:-11s,-0s"></i><i class="bgs rg0" style="left:47%;top:24%;width:14px;height:14px;animation-duration:25s,5s;animation-delay:-15s,-0s"></i><i class="bgs dt" style="left:38%;top:19%;width:4px;height:4px;animation-duration:27s,6s;animation-delay:-12s,-6s"></i><i class="bgs sp" style="left:12%;top:24%;width:14px;height:14px;animation-duration:23s,8s;animation-delay:-17s,-4s"></i><i class="bgs dm" style="left:57%;top:73%;width:10px;height:10px;animation-duration:20s,8s;animation-delay:-11s,-6s"></i><i class="bgs rg0" style="left:21%;top:13%;width:10px;height:10px;animation-duration:18s,6s;animation-delay:-7s,-3s"></i></div>
+<div class="bgl" aria-hidden="true"><i class="bgs dm" style="left:21%;top:53%;width:12px;height:12px;animation-duration:26s,5s;animation-delay:-2s,-8s"></i><i class="bgs dt" style="left:57%;top:56%;width:4px;height:4px;animation-duration:17s,6s;animation-delay:-2s,-8s"></i><i class="bgs dm" style="left:76%;top:53%;width:18px;height:18px;animation-duration:16s,6s;animation-delay:-1s,-8s"></i><i class="bgs dt" style="left:89%;top:26%;width:6px;height:6px;animation-duration:17s,9s;animation-delay:-18s,-3s"></i><i class="bgs dm" style="left:28%;top:66%;width:18px;height:18px;animation-duration:26s,9s;animation-delay:-13s,-5s"></i><i class="bgs dt" style="left:33%;top:13%;width:6px;height:6px;animation-duration:25s,7s;animation-delay:-16s,-7s"></i><i class="bgs dm" style="left:55%;top:24%;width:18px;height:18px;animation-duration:28s,7s;animation-delay:-4s,-7s"></i><i class="bgs dt" style="left:90%;top:47%;width:5px;height:5px;animation-duration:25s,8s;animation-delay:-18s,-7s"></i><i class="bgs dm" style="left:89%;top:60%;width:18px;height:18px;animation-duration:20s,8s;animation-delay:-11s,-0s"></i><i class="bgs dt" style="left:38%;top:19%;width:4px;height:4px;animation-duration:27s,6s;animation-delay:-12s,-6s"></i><i class="bgs dm" style="left:57%;top:73%;width:10px;height:10px;animation-duration:20s,8s;animation-delay:-11s,-6s"></i></div>
 <div id="site-ar" dir="rtl" lang="ar" style="background: #0A0908; color: #EDE6DA; font-family: 'Tajawal', system-ui, sans-serif; font-size: 17px; line-height: 1.8">
 
 <header style="position: sticky; top: 0; z-index: 5; background: rgba(10, 9, 8, 0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 80px); border-bottom: 2px solid #3A3022">
@@ -97,15 +119,10 @@ html{scroll-behavior:smooth}
 <section id="top" style="position: relative; overflow: hidden; padding: clamp(64px, 10vw, 120px) clamp(20px, 5vw, 80px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
 <div class="gl" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 900px; max-width: 130%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(217, 188, 140, 0.17) 0%, rgba(217, 188, 140, 0.05) 38%, rgba(217, 188, 140, 0) 64%)"></div>
 <span class="pt" aria-hidden="true" style="left: 12%; top: 70%; width: 4px; height: 4px; animation-delay: 0s"></span>
-<span class="pt" aria-hidden="true" style="left: 22%; top: 30%; width: 3px; height: 3px; animation-delay: 2.5s"></span>
 <span class="pt" aria-hidden="true" style="left: 34%; top: 82%; width: 5px; height: 5px; animation-delay: 5s"></span>
-<span class="pt" aria-hidden="true" style="left: 47%; top: 18%; width: 3px; height: 3px; animation-delay: 1.2s"></span>
 <span class="pt" aria-hidden="true" style="left: 58%; top: 88%; width: 4px; height: 4px; animation-delay: 6.5s"></span>
-<span class="pt" aria-hidden="true" style="left: 69%; top: 26%; width: 5px; height: 5px; animation-delay: 3.4s"></span>
 <span class="pt" aria-hidden="true" style="left: 80%; top: 72%; width: 3px; height: 3px; animation-delay: 7.6s"></span>
-<span class="pt" aria-hidden="true" style="left: 90%; top: 40%; width: 4px; height: 4px; animation-delay: 4.3s"></span>
 <span class="pt" aria-hidden="true" style="left: 16%; top: 48%; width: 3px; height: 3px; animation-delay: 8.2s"></span>
-<span class="pt" aria-hidden="true" style="left: 85%; top: 16%; width: 3px; height: 3px; animation-delay: 1.9s"></span>
 <div class="rg" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 640px; max-width: 92%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border: 2px solid #6B5836; border-radius: 50%"><span style="position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: #F6E8C8; box-shadow: 0 0 14px 4px rgba(217, 188, 140, 0.75)"></span></div>
 <div class="rg2" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 820px; max-width: 118%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border: 2px solid #3A3022; border-radius: 50%"><span style="position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: #F6E8C8; box-shadow: 0 0 14px 4px rgba(217, 188, 140, 0.75)"></span></div>
 <svg role="img" aria-label="شعار AMRO" viewBox="0 0 140 130" class="in" style="position: relative; width: 120px; height: auto" fill="none" stroke="#D9BC8C" stroke-linecap="round">
@@ -118,6 +135,7 @@ html{scroll-behavior:smooth}
 <div dir="ltr" class="in" style="animation-delay: .35s; position: relative; font-family: 'Great Vibes', cursive; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; color: #EDE6DA">Hairdresser</div>
 <div dir="ltr" class="in" style="animation-delay: .5s; position: relative; font-size: 14px; letter-spacing: 6px; color: #E0D8CA">WOMEN’S SALON · AL AIN</div>
 <h1 class="in" style="animation-delay: .65s; position: relative; margin: 20px 0 0; font-family: 'Amiri', serif; font-weight: 700; font-size: clamp(40px, 7vw, 72px); line-height: 1.3; color: #F6EFE2">شعرك تاجك</h1>
+<div class="hs in" style="animation-delay: .72s; position: relative; display: flex; justify-content: center; gap: 12px"><img src="assets/amro-photo-1.jpg" alt="من أعمال عمرو" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 15%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"><img src="assets/amro-photo-2.jpg" alt="من أعمال عمرو" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"><img src="assets/amro-photo-3.jpg" alt="من أعمال عمرو" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"></div>
 <p class="in" style="animation-delay: .8s; position: relative; margin: 0; max-width: 560px; color: #E0D8CA; font-size: 19px">صالون نسائي في العين للقصّ وصبغات الشعر والبالاياج والهايلايت والتصفيف، بلمسة تبرز جمالك وتزيد ثقتك.</p>
 <div class="in" style="animation-delay: .95s; position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 16px">
 <a href="https://wa.me/971568126090?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B9%D9%86%D8%AF%20%D8%B9%D9%85%D8%B1%D9%88" class="bt pl" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; background: #D9BC8C; color: #14110C; border-radius: 999px; font-weight: 700">احجزي عبر واتساب</a>
@@ -167,24 +185,35 @@ html{scroll-behavior:smooth}
 <div dir="ltr" style="font-size: 13px; letter-spacing: 5px; color: #CDBB96; text-align: right">PORTFOLIO</div>
 <h2 style="margin: 0; font-family: 'Amiri', serif; font-size: clamp(32px, 5vw, 48px); line-height: 1.4; color: #F6EFE2">من أعمالنا</h2>
 </div>
+<div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<h3 style="margin: 0; font-size: 24px; color: #F6EFE2">قبل وبعد</h3>
+<div class="ba" dir="ltr" style="--p: 50%">
+<img src="assets/ba-after.jpg" alt="بعد" loading="lazy">
+<img class="b2" src="assets/ba-before.jpg" alt="قبل" loading="lazy">
+<span class="bal" style="left: 14px">بعد</span><span class="bal" style="right: 14px">قبل</span>
+<span class="bah" aria-hidden="true"></span>
+<input type="range" min="0" max="100" value="50" aria-label="شريط المقارنة بين قبل وبعد" oninput="this.parentNode.style.setProperty('--p', this.value + '%')">
+</div>
+<p style="margin: 0; color: #E0D8CA; font-size: 16px">اسحبي الخط لتشوفي الفرق</p>
+</div>
 <div class="gal" style="display: grid; gap: 16px">
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-6.webp" alt="من أعمال عمرو 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-work-1.webp" alt="من أعمال عمرو 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-2.webp" alt="من أعمال عمرو 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-3.webp" alt="من أعمال عمرو 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-4.webp" alt="من أعمال عمرو 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-5.webp" alt="من أعمال عمرو 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-7.webp" alt="من أعمال عمرو 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-8.webp" alt="من أعمال عمرو 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-9.webp" alt="من أعمال عمرو 9" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-10.webp" alt="من أعمال عمرو 10" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-6.webp" src="assets/amro-clean-6-poster.jpg" alt="من أعمال عمرو 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-work-1.webp" src="assets/amro-work-1-poster.jpg" alt="من أعمال عمرو 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-2.webp" src="assets/amro-clean-2-poster.jpg" alt="من أعمال عمرو 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-3.webp" src="assets/amro-clean-3-poster.jpg" alt="من أعمال عمرو 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-4.webp" src="assets/amro-clean-4-poster.jpg" alt="من أعمال عمرو 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-5.webp" src="assets/amro-clean-5-poster.jpg" alt="من أعمال عمرو 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-7.webp" src="assets/amro-clip-7-poster.jpg" alt="من أعمال عمرو 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-8.webp" src="assets/amro-clip-8-poster.jpg" alt="من أعمال عمرو 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-9.webp" src="assets/amro-clip-9-poster.jpg" alt="من أعمال عمرو 9" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-10.webp" src="assets/amro-clip-10-poster.jpg" alt="من أعمال عمرو 10" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
 </div>
 <div class="pgal" style="display: grid; gap: 16px; margin-top: 8px">
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-1.jpg" alt="صور من أعمال عمرو 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-2.jpg" alt="صور من أعمال عمرو 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-3.jpg" alt="صور من أعمال عمرو 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-4.jpg" alt="صور من أعمال عمرو 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
-<div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-5.jpg" alt="صور من أعمال عمرو 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
+<div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-9.jpg" alt="صور من أعمال عمرو 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-6.jpg" alt="صور من أعمال عمرو 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-7.jpg" alt="صور من أعمال عمرو 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-8.jpg" alt="صور من أعمال عمرو 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div>
@@ -283,15 +312,10 @@ html{scroll-behavior:smooth}
 <section id="top-en" style="position: relative; overflow: hidden; padding: clamp(64px, 10vw, 120px) clamp(20px, 5vw, 80px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
 <div class="gl" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 900px; max-width: 130%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(217, 188, 140, 0.17) 0%, rgba(217, 188, 140, 0.05) 38%, rgba(217, 188, 140, 0) 64%)"></div>
 <span class="pt" aria-hidden="true" style="left: 12%; top: 70%; width: 4px; height: 4px; animation-delay: 0s"></span>
-<span class="pt" aria-hidden="true" style="left: 22%; top: 30%; width: 3px; height: 3px; animation-delay: 2.5s"></span>
 <span class="pt" aria-hidden="true" style="left: 34%; top: 82%; width: 5px; height: 5px; animation-delay: 5s"></span>
-<span class="pt" aria-hidden="true" style="left: 47%; top: 18%; width: 3px; height: 3px; animation-delay: 1.2s"></span>
 <span class="pt" aria-hidden="true" style="left: 58%; top: 88%; width: 4px; height: 4px; animation-delay: 6.5s"></span>
-<span class="pt" aria-hidden="true" style="left: 69%; top: 26%; width: 5px; height: 5px; animation-delay: 3.4s"></span>
 <span class="pt" aria-hidden="true" style="left: 80%; top: 72%; width: 3px; height: 3px; animation-delay: 7.6s"></span>
-<span class="pt" aria-hidden="true" style="left: 90%; top: 40%; width: 4px; height: 4px; animation-delay: 4.3s"></span>
 <span class="pt" aria-hidden="true" style="left: 16%; top: 48%; width: 3px; height: 3px; animation-delay: 8.2s"></span>
-<span class="pt" aria-hidden="true" style="left: 85%; top: 16%; width: 3px; height: 3px; animation-delay: 1.9s"></span>
 <div class="rg" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 640px; max-width: 92%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border: 2px solid #6B5836; border-radius: 50%"><span style="position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: #F6E8C8; box-shadow: 0 0 14px 4px rgba(217, 188, 140, 0.75)"></span></div>
 <div class="rg2" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 820px; max-width: 118%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border: 2px solid #3A3022; border-radius: 50%"><span style="position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: #F6E8C8; box-shadow: 0 0 14px 4px rgba(217, 188, 140, 0.75)"></span></div>
 <svg role="img" aria-label="AMRO logo" viewBox="0 0 140 130" class="in" style="position: relative; width: 120px; height: auto" fill="none" stroke="#D9BC8C" stroke-linecap="round">
@@ -304,6 +328,7 @@ html{scroll-behavior:smooth}
 <div dir="ltr" class="in" style="animation-delay: .35s; position: relative; font-family: 'Great Vibes', cursive; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; color: #EDE6DA">Hairdresser</div>
 <div dir="ltr" class="in" style="animation-delay: .5s; position: relative; font-size: 14px; letter-spacing: 6px; color: #E0D8CA">WOMEN’S SALON · AL AIN</div>
 <h1 class="in" style="animation-delay: .65s; position: relative; margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(40px, 7vw, 72px); line-height: 1.3; color: #F6EFE2">Your Hair, Your Crown</h1>
+<div class="hs in" style="animation-delay: .72s; position: relative; display: flex; justify-content: center; gap: 12px"><img src="assets/amro-photo-1.jpg" alt="Amro’s work" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 15%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"><img src="assets/amro-photo-2.jpg" alt="Amro’s work" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"><img src="assets/amro-photo-3.jpg" alt="Amro’s work" style="width: clamp(86px, 24vw, 132px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%; border: 2px solid #D9BC8C; border-radius: 999px 999px 14px 14px; cursor: zoom-in"></div>
 <p class="in" style="animation-delay: .8s; position: relative; margin: 0; max-width: 560px; color: #E0D8CA; font-size: 19px">A ladies’ hair salon in Al Ain for cuts, hair colour, balayage, highlights and styling, with a touch that brings out your beauty and confidence.</p>
 <div class="in" style="animation-delay: .95s; position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 16px">
 <a href="https://wa.me/971568126090?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment%20with%20Amro" class="bt pl" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; background: #D9BC8C; color: #14110C; border-radius: 999px; font-weight: 700">Book on WhatsApp</a>
@@ -353,24 +378,35 @@ html{scroll-behavior:smooth}
 <div dir="ltr" style="font-size: 13px; letter-spacing: 5px; color: #CDBB96; text-align: left">PORTFOLIO</div>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 5vw, 48px); line-height: 1.4; color: #F6EFE2">Our Work</h2>
 </div>
+<div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<h3 style="margin: 0; font-size: 24px; color: #F6EFE2">Before &amp; After</h3>
+<div class="ba" dir="ltr" style="--p: 50%">
+<img src="assets/ba-after.jpg" alt="After" loading="lazy">
+<img class="b2" src="assets/ba-before.jpg" alt="Before" loading="lazy">
+<span class="bal" style="left: 14px">After</span><span class="bal" style="right: 14px">Before</span>
+<span class="bah" aria-hidden="true"></span>
+<input type="range" min="0" max="100" value="50" aria-label="Before and after comparison" oninput="this.parentNode.style.setProperty('--p', this.value + '%')">
+</div>
+<p style="margin: 0; color: #E0D8CA; font-size: 16px">Drag the line to compare</p>
+</div>
 <div class="gal" style="display: grid; gap: 16px">
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-6.webp" alt="Amro’s work 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-work-1.webp" alt="Amro’s work 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-2.webp" alt="Amro’s work 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-3.webp" alt="Amro’s work 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-4.webp" alt="Amro’s work 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clean-5.webp" alt="Amro’s work 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-7.webp" alt="Amro’s work 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-8.webp" alt="Amro’s work 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-9.webp" alt="Amro’s work 9" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-clip-10.webp" alt="Amro’s work 10" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-6.webp" src="assets/amro-clean-6-poster.jpg" alt="Amro’s work 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-work-1.webp" src="assets/amro-work-1-poster.jpg" alt="Amro’s work 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-2.webp" src="assets/amro-clean-2-poster.jpg" alt="Amro’s work 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-3.webp" src="assets/amro-clean-3-poster.jpg" alt="Amro’s work 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-4.webp" src="assets/amro-clean-4-poster.jpg" alt="Amro’s work 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clean-5.webp" src="assets/amro-clean-5-poster.jpg" alt="Amro’s work 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-7.webp" src="assets/amro-clip-7-poster.jpg" alt="Amro’s work 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-8.webp" src="assets/amro-clip-8-poster.jpg" alt="Amro’s work 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-9.webp" src="assets/amro-clip-9-poster.jpg" alt="Amro’s work 9" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="ph rv fr" style="aspect-ratio: 9 / 16; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img data-full="assets/amro-clip-10.webp" src="assets/amro-clip-10-poster.jpg" alt="Amro’s work 10" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
 </div>
 <div class="pgal" style="display: grid; gap: 16px; margin-top: 8px">
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-1.jpg" alt="Photos of Amro’s work 1" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-2.jpg" alt="Photos of Amro’s work 2" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-3.jpg" alt="Photos of Amro’s work 3" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-4.jpg" alt="Photos of Amro’s work 4" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
-<div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-5.jpg" alt="Photos of Amro’s work 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
+<div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-9.jpg" alt="Photos of Amro’s work 5" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-6.jpg" alt="Photos of Amro’s work 6" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-7.jpg" alt="Photos of Amro’s work 7" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%"></div>
 <div class="ph rv fr" style="aspect-ratio: 1 / 1; overflow: hidden; border: 2px solid #3A3022; border-radius: 18px; background: #1A1611"><img src="assets/amro-photo-8.jpg" alt="Photos of Amro’s work 8" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div>
@@ -451,6 +487,8 @@ html{scroll-behavior:smooth}
 </footer>
 
 </div>
+<a class="wa" href="https://wa.me/971568126090?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B9%D9%86%D8%AF%20%D8%B9%D9%85%D8%B1%D9%88" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14110C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+<div id="lb" hidden role="dialog" aria-modal="true"><button class="x" type="button" aria-label="Close" onclick="closeLb()">&times;</button><img alt=""><a target="_blank" rel="noopener"></a></div>
 <script>
 function setLang(l){
   var en=l==='en';
@@ -466,6 +504,23 @@ function setLang(l){
   try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('amro-lang')}catch(e){}
   if(l==='en')setLang('en');
 })();
+function openLb(im){
+  var lb=document.getElementById('lb'),en=document.documentElement.lang==='en';
+  lb.querySelector('img').src=im.getAttribute('data-full')||im.src;
+  var a=lb.querySelector('a');
+  a.textContent=en?'Request this look on WhatsApp':'اطلبي نفس الإطلالة عبر واتساب';
+  a.href='https://wa.me/971568126090?text='+encodeURIComponent((en?'Hello, I would like this look from the website: ':'مرحبا، حابة نفس هالإطلالة من الموقع: ')+(im.alt||''));
+  lb.hidden=false;
+}
+function closeLb(){var lb=document.getElementById('lb');lb.hidden=true;lb.querySelector('img').removeAttribute('src')}
+document.addEventListener('click',function(e){
+  var t=e.target;
+  if(t.id==='lb'){closeLb();return}
+  var ph=t.closest&&t.closest('.gal .ph,.pgal .ph');
+  var im=ph?ph.querySelector('img'):(t.matches&&t.matches('.hs img')?t:null);
+  if(im)openLb(im);
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
 </script>
 </body>
 </html>
